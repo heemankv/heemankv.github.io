@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#efebe4"/>
+  
+        <rect x="48" y="48" width="704" height="504" fill="#f5f1eb" stroke="#dcd7cc" stroke-width="1.5"/>
+        <rect x="96" y="130" width="90" height="90" fill="#ff6600"/>
+        <text x="141" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#ffffff">DR</text>
+        <text x="218" y="182" font-family="Inter, sans-serif" font-size="42" font-weight="700" letter-spacing="2" fill="#1a1a1a">DRAFTPAD</text>
+        <text x="218" y="218" font-family="monospace" font-size="14" letter-spacing="2" fill="#6b6b6b">ARCHIVE 05 / DECK</text>
+        <line x1="96" y1="278" x2="704" y2="278" stroke="#dcd7cc" stroke-width="1.5"/>
+        <rect x="96" y="318" width="290" height="160" fill="none" stroke="#dcd7cc" stroke-width="1.5"/>
+        <rect x="414" y="318" width="290" height="160" fill="none" stroke="#dcd7cc" stroke-width="1.5"/>
+  <text x="72" y="576" font-family="monospace" font-size="12" letter-spacing="2" fill="#6b6b6b">ARCHIVE 05 / DECK — DRAFTPAD</text>
+</svg>

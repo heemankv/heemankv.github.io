@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#efebe4"/>
+  
+        <rect x="40" y="40" width="720" height="520" fill="#f5f1eb" stroke="#dcd7cc" stroke-width="1.5"/>
+        <path d="M40 430 L210 260 L360 370 L530 205 L760 410 L760 560 L40 560 Z" fill="#dcd7cc"/>
+        <path d="M40 470 L250 320 L420 420 L610 270 L760 440 L760 560 L40 560 Z" fill="#1a1a1a" opacity="0.08"/>
+        <circle cx="620" cy="145" r="46" fill="#ff6600" opacity="0.88"/>
+        <g fill="#1a1a1a" opacity="0.82">
+          <circle cx="240" cy="395" r="14"/><rect x="226" y="414" width="28" height="58"/>
+          <circle cx="300" cy="388" r="14"/><rect x="286" y="407" width="28" height="65"/>
+          <circle cx="360" cy="392" r="14"/><rect x="346" y="411" width="28" height="61"/>
+          <circle cx="420" cy="386" r="14"/><rect x="406" y="405" width="28" height="67"/>
+          <circle cx="480" cy="394" r="14"/><rect x="466" y="413" width="28" height="59"/>
+        </g>
+  <text x="72" y="576" font-family="monospace" font-size="12" letter-spacing="2" fill="#6b6b6b">DEVCON // 2024 — SOLARIS TEAM</text>
+</svg>

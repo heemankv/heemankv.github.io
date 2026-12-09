@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfe6ee"/>
+      <stop offset="65%" stop-color="#ece8e0"/>
+      <stop offset="100%" stop-color="#d7d0c4"/>
+    </linearGradient>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#ebe4d8"/>
+      <path d="M0 0 L24 24 M12 -12 L36 12 M-12 12 L12 36" stroke="#8a3324" stroke-width="5"/>
+      <path d="M24 0 L0 24" stroke="#2f3640" stroke-width="2" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <!-- Distant horizon & railing -->
+  <ellipse cx="400" cy="700" rx="520" ry="60" fill="#cfd6dc" opacity="0.6"/>
+  <rect x="0" y="795" width="800" height="14" fill="#8f897e" opacity="0.5"/>
+  <!-- Soft clouds -->
+  <ellipse cx="220" cy="210" rx="190" ry="45" fill="#ffffff" opacity="0.5"/>
+  <ellipse cx="590" cy="170" rx="220" ry="50" fill="#ffffff" opacity="0.45"/>
+  <!-- Shoulders & patterned editorial shirt -->
+  <path d="M120 1000 C130 760, 220 675, 360 660 L530 660 C660 680, 740 770, 770 1000 Z" fill="url(#weave)"/>
+  <path d="M350 660 L440 770 L535 660" fill="#d9cbb8" stroke="#1a1a1a" stroke-width="2" opacity="0.6"/>
+  <!-- Neck & Head silhouette -->
+  <path d="M385 520 L485 520 L505 685 L370 685 Z" fill="#c79573"/>
+  <ellipse cx="430" cy="405" rx="115" ry="138" fill="#d4a382"/>
+  <!-- Beard & Hair -->
+  <path d="M320 400 C315 510, 380 565, 460 545 C515 530, 540 470, 540 390 C505 445, 455 468, 390 462 C355 458, 330 430, 320 400 Z" fill="#231f20"/>
+  <!-- Editorial Sun Hat -->
+  <ellipse cx="430" cy="282" rx="175" ry="38" transform="rotate(-14 430 282)" fill="#a88463"/>
+  <path d="M310 285 L360 175 C395 162, 475 170, 515 205 L545 275 Z" fill="#9c7856"/>
+  <path d="M317 268 C390 250, 475 256, 538 272" stroke="#1a1a1a" stroke-width="14" fill="none"/>
+  <!-- Glasses -->
+  <rect x="342" y="348" width="66" height="40" rx="6" fill="#1a1a1a" opacity="0.82" stroke="#e5e2d9" stroke-width="2"/>
+  <rect x="422" y="346" width="68" height="40" rx="6" fill="#1a1a1a" opacity="0.82" stroke="#e5e2d9" stroke-width="2"/>
+  <line x1="408" y1="365" x2="422" y2="365" stroke="#e5e2d9" stroke-width="3"/>
+  <!-- Warm editorial grain frame -->
+  <rect width="800" height="1000" fill="none" stroke="#e5e2d9" stroke-width="2"/>
+</svg>

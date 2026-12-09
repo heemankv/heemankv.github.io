@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julian Vance — Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Material+Symbols+Outlined:wght@400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Fixed Glassmorphic Navbar -->
+  <header class="site-nav" id="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+
+      <!-- Fades in centered when scrolled past the hero -->
+      <div class="site-nav__center" aria-label="Section tabs">
+        <button type="button" class="tab-btn is-active" data-tab="career">career</button>
+        <button type="button" class="tab-btn" data-tab="hacks">hacks</button>
+        <button type="button" class="tab-btn" data-tab="articles">articles</button>
+      </div>
+
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="#work-tabs-anchor" class="site-nav__link site-nav__link--work">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__left">
+        <p class="eyebrow eyebrow--orange hero__eyebrow">JULIANVANCE.DEV</p>
+        <h1 class="hero__title">Julian<br />Vance.</h1>
+        <p class="hero__subtitle">
+          Systems engineer. Startup builder. Optimist, crafting tools people rely on.
+        </p>
+
+        <div class="hero__status">
+          <span class="hero__status-dot" aria-hidden="true"></span>
+          <span>Shipping distributed engines at Nexus Labs with curiosity and grit</span>
+        </div>
+
+        <div class="hero__socials">
+          <a href="contact.html" class="hero__social-link">TWITTER / X</a>
+          <span class="hero__social-sep">·</span>
+          <a href="contact.html" class="hero__social-link">LINKEDIN</a>
+          <span class="hero__social-sep">·</span>
+          <a href="contact.html" class="hero__social-link">GITHUB</a>
+          <span class="hero__social-sep">·</span>
+          <a href="#articles" class="hero__social-link" onclick="document.querySelector('[data-tab=articles]').click()">SUBSTACK</a>
+        </div>
+
+        <a href="#work-tabs-anchor" class="hero__scroll">
+          <span class="eyebrow eyebrow--orange">SCROLL</span>
+          <svg class="hero__scroll-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero__right">
+        <div class="portrait-frame">
+          <img
+            src="assets/images/portrait.svg"
+            alt="Editorial portrait illustration"
+            class="portrait-frame__img"
+          />
+          <span class="portrait-frame__caption">&rsquo;San Francisco, 2026.&rsquo;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- In-Page Tab Bar -->
+    <div id="work-tabs-anchor"></div>
+    <div class="inpage-tabbar" id="inpage-tabbar">
+      <div class="inpage-tabbar__inner">
+        <button type="button" class="tab-btn is-active" data-tab="career">career</button>
+        <button type="button" class="tab-btn" data-tab="hacks">hacks</button>
+        <button type="button" class="tab-btn" data-tab="articles">articles</button>
+      </div>
+    </div>
+
+    <!-- Tab Panels -->
+    <section class="tab-section">
+      <!-- CAREER TAB -->
+      <div class="tab-panel is-active" data-tab-panel="career">
+        <div class="container-wide">
+          <!-- 01: Nexus Labs -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/career-1.svg" alt="Nexus Labs team offsite" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--orange">NEXUS LABS</p>
+              <h2 class="career-card__title">Core contributor to Atlas, the open-source rollup sequencer.</h2>
+              <ul class="career-card__bullets">
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Architected the native execution pipeline — 8x throughput gain across state transitions.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Led Hyperion testnet launch — 4,500+ TPS sustained under production load.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Built distributed snapshot sync and 30+ telemetry monitors across five clusters.</span>
+                </li>
+              </ul>
+              <div class="career-card__footer">
+                <span class="career-card__dates">ACTIVE / JUN 2024 - PRESENT</span>
+                <a href="story-nexus.html" class="story-cta">READ THE FULL STORY →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- 02: Solaris Protocol -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/career-2.svg" alt="Solaris Protocol engineering team" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--orange">SOLARIS PROTOCOL</p>
+              <h2 class="career-card__title">Financial infrastructure that crossed $12M TVL.</h2>
+              <ul class="career-card__bullets">
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Engineered core smart contract modules and real-time order-book indexing services.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Shipped multi-chain liquidity routing with zero-downtime migration tooling.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Partnered with audit teams to ship deterministic settlement verification suites.</span>
+                </li>
+              </ul>
+              <div class="career-card__footer">
+                <span class="career-card__dates">JUL 2022 - JUL 2024 / FULL STACK</span>
+                <a href="story-solaris.html" class="story-cta">READ THE FULL STORY →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- 03: Kinetix Bio -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/career-3.svg" alt="Kinetix Bio research platform" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--orange">KINETIX BIO</p>
+              <h2 class="career-card__title">Turning raw lab datasets into interactive discovery tools.</h2>
+              <ul class="career-card__bullets">
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Directed product engineering for a search engine spanning 140k+ molecular records.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Redesigned query latency down from 4.2s to under 180ms with precomputed indices.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Onboarded six university research groups during the initial six-month beta.</span>
+                </li>
+              </ul>
+              <div class="career-card__footer">
+                <span class="career-card__dates">AUG 2023 - FEB 2024 / PRODUCT LEAD</span>
+                <a href="story-kinetix.html" class="story-cta">READ THE FULL STORY →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- 04: Verge Social -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/career-4.svg" alt="Verge Social founding cohort" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--orange">VERGE SOCIAL</p>
+              <h2 class="career-card__title">Creator reputation graphs backed by verifiable credentials.</h2>
+              <ul class="career-card__bullets">
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Built the initial web application, wallet onboarding flow, and contributor badges.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Helped take the prototype from campus dorm rooms through pre-seed accelerator demo day.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Scaled weekly active creators to 3,200+ in the opening sixty days.</span>
+                </li>
+              </ul>
+              <div class="career-card__footer">
+                <span class="career-card__dates">FEB 2022 - JUN 2022 / FOUNDING TECH</span>
+                <a href="story-verge.html" class="story-cta">READ THE FULL STORY →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- 05: DraftPad -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/career-5.svg" alt="DraftPad browser studio" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--orange">DRAFTPAD.IO</p>
+              <h2 class="career-card__title">Minimalist slide decks built from plain markdown in seconds.</h2>
+              <p class="career-card__copy">
+                Co-created a stripped-back presentation tool for engineers who hate dragging text boxes. Reached top five on Product Hunt, handled 18,000+ exported decks in week one, and taught me everything about shipping fast for real users.
+              </p>
+              <div class="career-card__footer">
+                <span class="career-card__dates">OCT 2021 / CO-FOUNDER</span>
+                <a href="story-draftpad.html" class="story-cta">READ THE FULL STORY →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- 06: CodeCraft Academy (No full story link) -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/career-6.svg" alt="CodeCraft Academy mentorship" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--orange">CODECRAFT ACADEMY</p>
+              <h2 class="career-card__title">Teaching Assistant — where it all started.</h2>
+              <ul class="career-card__bullets">
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Mentored students daily on data structures and algorithms during freshman year.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Covered the full fundamentals: trees, dynamic programming, tries, and graph traversal.</span>
+                </li>
+                <li class="career-card__bullet">
+                  <span class="career-card__arrow">→</span>
+                  <span>Sparked a habit of teaching and writing technical deep dives that sticks today.</span>
+                </li>
+              </ul>
+              <div class="career-card__footer">
+                <span class="career-card__dates">MAY 2021 - AUG 2021 / TEACHING ASSISTANT</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- HACKS TAB -->
+      <div class="tab-panel" data-tab-panel="hacks">
+        <div class="container-wide">
+          <!-- Hack 1 -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/hack-1.svg" alt="MotoPulse telemetry interface" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--muted">SIDE PROJECT</p>
+              <h3 class="hack-card__title">MotoPulse</h3>
+              <p class="hack-card__desc">
+                Real-time telemetry for weekend riders. Monitor RPM, oil temperature, lean angle, and throttle response — streamed directly from the ECU to a distraction-free cockpit.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">WEBSITE</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 2 (Video Embed Card) -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <div class="video-card" data-modal-open="video-modal" role="button" tabindex="0">
+                <div class="video-card__top">
+                  <span class="video-card__avatar">JV</span>
+                  <div>
+                    <div style="font-weight: 600;">SignalMesh Demo</div>
+                    <div style="font-size: 11px; opacity: 0.72;">Julian Vance</div>
+                  </div>
+                </div>
+                <div class="video-card__center">
+                  <div class="video-card__headline">Subscribing to<br />Private Streams</div>
+                  <span class="video-card__play">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                    </svg>
+                  </span>
+                </div>
+                <div class="video-card__bottom">
+                  <span>02:48 WALKTHROUGH</span>
+                  <span class="video-card__badge">Watch Demo Preview</span>
+                </div>
+              </div>
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--muted">SOLANA BUILDATHON</p>
+              <h3 class="hack-card__title">signalmesh.xyz</h3>
+              <p class="hack-card__desc">
+                A living network where analysts and autonomous agents publish verifiable research feeds. Every encrypted stream settles cleanly to subscribers in real time.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">WEBSITE</a>
+                <span class="hack-card__sep"></span>
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+                <span class="hack-card__sep"></span>
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="video-modal">YOUTUBE</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 3 -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/hack-3.svg" alt="CoPilot PR reviewer" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--muted">ETHGLOBAL SINGAPORE — BOUNTY WINNER</p>
+              <h3 class="hack-card__title">CoPilot PR</h3>
+              <p class="hack-card__desc">
+                An automated repository steward that runs static invariants, flags subtle state-machine regressions, and drafts clear inline review notes before maintainers wake up.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">WEBSITE</a>
+                <span class="hack-card__sep"></span>
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 4 -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/hack-4.svg" alt="VaultBridge protocol" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--muted">FINTECH HACKATHON — 2ND PLACE</p>
+              <h3 class="hack-card__title">VaultBridge</h3>
+              <p class="hack-card__desc">
+                Cross-border treasury settlement rails pairing tokenized T-bills with instant liquidity pools and deterministic compliance proofs.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">WEBSITE</a>
+                <span class="hack-card__sep"></span>
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 5 -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/hack-5.svg" alt="YieldGrid app" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--muted">ETHINDIA 2022</p>
+              <h3 class="hack-card__title">YieldGrid</h3>
+              <p class="hack-card__desc">
+                Automated concentrated-liquidity rebalancer with visual range simulations and one-click backtesting across historical volatility regimes.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 6 -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/hack-6.svg" alt="TraceKit zero-knowledge verifier" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--muted">INFRASTRUCTURE SPRINT</p>
+              <h3 class="hack-card__title">TraceKit</h3>
+              <p class="hack-card__desc">
+                A lightweight execution tracer that turns circuit witness dumps into searchable flamegraphs for debugging constraint bottlenecks.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">WEBSITE</a>
+                <span class="hack-card__sep"></span>
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 7 -->
+          <article class="editorial-row">
+            <div class="editorial-row__media reveal-left">
+              <img src="assets/images/hack-7.svg" alt="StudioPaws photography journal" />
+            </div>
+            <div class="editorial-row__content reveal-right">
+              <p class="eyebrow eyebrow--muted">SIDE PROJECT</p>
+              <h3 class="hack-card__title">@studiopaws.journal</h3>
+              <p class="hack-card__desc">
+                A neighborhood photo essay series capturing rescued street dogs and the cafes that adopt them, shot entirely on 35mm film.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">ARCHIVE</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="short-divider"></div>
+
+          <!-- Hack 8 -->
+          <article class="editorial-row editorial-row--flipped">
+            <div class="editorial-row__media reveal-right">
+              <img src="assets/images/hack-8.svg" alt="BuildMate campus network" />
+            </div>
+            <div class="editorial-row__content reveal-left">
+              <p class="eyebrow eyebrow--muted">FIRST SELF-DRIVEN PROJECT</p>
+              <h3 class="hack-card__title">BuildMate</h3>
+              <p class="hack-card__desc">
+                A campus directory matching student designers, hardware tinkerers, and programmers looking for weekend hackathon teammates.
+              </p>
+              <div class="hack-card__links">
+                <a href="#work-tabs-anchor" class="hack-card__link" data-modal-open="demo-modal">GITHUB</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ARTICLES TAB -->
+      <div class="tab-panel" data-tab-panel="articles">
+        <div class="container-articles">
+          <div class="articles-list">
+            <a href="#articles" class="article-row" data-modal-open="article-modal-1">
+              <div class="article-row__date">
+                <span class="eyebrow eyebrow--muted">DECEMBER 9, 2025</span>
+              </div>
+              <div class="article-row__body">
+                <h3 class="article-row__title">The Evolution of Immutable Storage</h3>
+                <p class="article-row__summary">
+                  Understanding Merkle Trees, Patricia Tries, and how state-commitments evolved into modern high-throughput databases.
+                </p>
+                <span class="story-cta">READ ON SUBSTACK →</span>
+              </div>
+            </a>
+
+            <a href="#articles" class="article-row" data-modal-open="article-modal-2">
+              <div class="article-row__date">
+                <span class="eyebrow eyebrow--muted">NOVEMBER 18, 2025</span>
+              </div>
+              <div class="article-row__body">
+                <h3 class="article-row__title">Deterministic Execution &amp; Provable Compute</h3>
+                <p class="article-row__summary">
+                  Moving from social consensus to mathematical certainty: breaking down algebraic execution traces in plain English.
+                </p>
+                <span class="story-cta">READ ON SUBSTACK →</span>
+              </div>
+            </a>
+
+            <a href="#articles" class="article-row" data-modal-open="article-modal-3">
+              <div class="article-row__date">
+                <span class="eyebrow eyebrow--muted">OCTOBER 4, 2025</span>
+              </div>
+              <div class="article-row__body">
+                <h3 class="article-row__title">Notes on Building Calm Developer Tools</h3>
+                <p class="article-row__summary">
+                  Why latency budgets, honest error messages, and zero-config defaults matter more than shiny feature matrices.
+                </p>
+                <span class="story-cta">READ ON SUBSTACK →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Burnt Rust CTA Banner -->
+    <section class="cta-banner-wrap">
+      <div class="cta-banner">
+        <h2 class="cta-banner__title">
+          Always shipping. Always learning. Always open to coffee.
+        </h2>
+        <a href="guestbook.html" class="cta-banner__btn">
+          <span>Sign my guestbook</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+
+  <!-- Dummy Modals for Interactive Demo Previews -->
+  <div class="modal-backdrop" id="demo-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">ARCHIVE PREVIEW</p>
+          <h3 class="modal-card__title">Dummy Project Link</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <p class="modal-card__body">
+        This static editorial template uses dummy copy and artwork. Replace this href with your live deployment or repository URL when customizing.
+      </p>
+      <button type="button" class="guestbook-submit-btn" data-modal-close>CLOSE PREVIEW</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">WALKTHROUGH PLAYER</p>
+          <h3 class="modal-card__title">SignalMesh — 02:48 Demo</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <div style="background:#141619;color:#f5f1eb;padding:48px 24px;text-align:center;margin-bottom:20px;border:1px solid #e5e2d9;">
+        <p class="eyebrow eyebrow--orange" style="margin-bottom:10px;">DUMMY VIDEO STREAM</p>
+        <p style="font-family:var(--font-headline);font-size:22px;">Encrypted real-time stream walkthrough placeholder.</p>
+      </div>
+      <button type="button" class="guestbook-submit-btn" data-modal-close>CLOSE PLAYER</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="article-modal-1" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">ESSAY EXCERPT · DEC 9, 2025</p>
+          <h3 class="modal-card__title">The Evolution of Immutable Storage</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <p class="modal-card__body">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Merkle structures allow lightweight clients to verify state inclusion in logarithmic steps without trusting intermediate storage nodes.
+      </p>
+      <button type="button" class="guestbook-submit-btn" data-modal-close>DONE READING</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="article-modal-2" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">ESSAY EXCERPT · NOV 18, 2025</p>
+          <h3 class="modal-card__title">Deterministic Execution &amp; Provable Compute</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <p class="modal-card__body">
+        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. By decoupling trace generation from verification, systems can validate heavy computation in milliseconds.
+      </p>
+      <button type="button" class="guestbook-submit-btn" data-modal-close>DONE READING</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="article-modal-3" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">ESSAY EXCERPT · OCT 4, 2025</p>
+          <h3 class="modal-card__title">Notes on Building Calm Developer Tools</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <p class="modal-card__body">
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Great infrastructure tools stay invisible until you need clarity, then give you exact answers without noise.
+      </p>
+      <button type="button" class="guestbook-submit-btn" data-modal-close>DONE READING</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

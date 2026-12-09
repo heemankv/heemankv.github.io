@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinetix Bio — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link is-active">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="story-page">
+      <div class="story-back-wrap">
+        <a href="index.html#career" class="story-back">← BACK TO TIMELINE</a>
+      </div>
+
+      <header class="story-header">
+        <p class="eyebrow eyebrow--muted">PRODUCT LEAD · AUG 2023 → FEB 2024</p>
+        <h1 class="story-header__title">Kinetix Bio</h1>
+        <p class="story-header__lead">
+          Turning sprawling computational chemistry spreadsheets into fast, searchable visual workbenches for university labs.
+        </p>
+      </header>
+
+      <section class="story-gallery story-gallery--two">
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-3a.svg" alt="Kinetix Bio interface" />
+        </div>
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-3b.svg" alt="Kinetix Bio indexing engine" />
+        </div>
+      </section>
+
+      <section class="story-prose">
+        <p>
+          Researchers at <strong>Kinetix Bio</strong> had accumulated over 140,000 compound profiles locked inside fragmented CSV archives. I stepped in to lead product architecture and ship a unified web explorer.
+        </p>
+
+        <ul class="story-points">
+          <li class="story-point">
+            <span class="story-point__num">01</span>
+            <span>
+              Replaced slow full-table scans with precomputed inverted indices, cutting median query response from <strong>4.2s down to 180ms</strong>.
+            </span>
+          </li>
+          <li class="story-point">
+            <span class="story-point__num">02</span>
+            <span>
+              Built an editorial comparison workbench allowing researchers to diff two compound families side by side without exporting to external notebooks.
+            </span>
+          </li>
+        </ul>
+
+        <p>
+          Six university research labs adopted the platform during beta, proving how much speed alone changes daily scientific workflows.
+        </p>
+      </section>
+
+      <nav class="story-pagination" aria-label="Story navigation">
+        <a href="story-solaris.html" class="story-pagination__link">
+          <span class="story-pagination__dir">← PREVIOUS ROLE</span>
+          <span class="story-pagination__name">Solaris Protocol</span>
+        </a>
+        <div class="story-pagination__divider" aria-hidden="true"></div>
+        <a href="story-verge.html" class="story-pagination__link story-pagination__link--next">
+          <span class="story-pagination__dir">NEXT ROLE →</span>
+          <span class="story-pagination__name">Verge Social</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

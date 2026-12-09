@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Material+Symbols+Outlined:wght@400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link is-active">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-page">
+    <p class="eyebrow eyebrow--muted">GET IN TOUCH</p>
+    <h1 class="page-title-lg">Say hello.</h1>
+    <p class="page-intro">
+      Contact me on 9999999999.
+    </p>
+
+    <!-- 2 Featured Cards -->
+    <div class="contact-cards">
+      <a href="#schedule" class="contact-card" data-modal-open="schedule-modal">
+        <div>
+          <p class="eyebrow eyebrow--muted">BOOK A CALL</p>
+          <p class="contact-card__title">30 min · Google Meet</p>
+        </div>
+        <span class="story-cta">SCHEDULE →</span>
+      </a>
+
+      <a href="guestbook.html" class="contact-card">
+        <div>
+          <p class="eyebrow eyebrow--muted">GUESTBOOK</p>
+          <p class="contact-card__title">Sign my wall</p>
+        </div>
+        <span class="story-cta">VISIT →</span>
+      </a>
+    </div>
+
+    <!-- 6 Hairline-Divided Contact Rows -->
+    <div class="contact-rows">
+      <a href="mailto:hello@julianvance.dev" class="contact-row">
+        <span class="eyebrow eyebrow--muted">TWITTER / X</span>
+        <span class="contact-row__value">@julianvance</span>
+      </a>
+      <a href="mailto:hello@julianvance.dev" class="contact-row">
+        <span class="eyebrow eyebrow--muted">LINKEDIN</span>
+        <span class="contact-row__value">in/julianvance</span>
+      </a>
+      <a href="mailto:hello@julianvance.dev" class="contact-row">
+        <span class="eyebrow eyebrow--muted">EMAIL</span>
+        <span class="contact-row__value">hello@julianvance.dev</span>
+      </a>
+      <a href="mailto:hello@julianvance.dev" class="contact-row">
+        <span class="eyebrow eyebrow--muted">GITHUB</span>
+        <span class="contact-row__value">@julianvance</span>
+      </a>
+      <a href="mailto:hello@julianvance.dev" class="contact-row">
+        <span class="eyebrow eyebrow--muted">TELEGRAM</span>
+        <span class="contact-row__value">@julianvance</span>
+      </a>
+      <a href="index.html#articles" class="contact-row">
+        <span class="eyebrow eyebrow--muted">SUBSTACK</span>
+        <span class="contact-row__value">@julianvance</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+
+  <!-- Dummy Call Scheduling Modal -->
+  <div class="modal-backdrop" id="schedule-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <p class="eyebrow eyebrow--orange">30 MIN · GOOGLE MEET</p>
+          <h3 class="modal-card__title">Pick a dummy time slot</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      </div>
+      <p class="modal-card__body">
+        Select any placeholder window below to preview the booking interaction.
+      </p>
+      <div class="slot-grid">
+        <button type="button" class="slot-btn is-selected">Thu · 10:30 AM</button>
+        <button type="button" class="slot-btn">Thu · 03:00 PM</button>
+        <button type="button" class="slot-btn">Fri · 11:00 AM</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <button type="button" class="guestbook-submit-btn" id="confirm-slot-btn">CONFIRM SLOT →</button>
+        <span id="slot-status" style="font-size:13px;color:var(--primary);"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Material+Symbols+Outlined:wght@400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link is-active">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="resume-page">
+    <div class="resume-header">
+      <div>
+        <p class="eyebrow eyebrow--orange">CURRICULUM VITAE</p>
+        <h1 class="page-title-lg" style="font-size:72px;margin-bottom:8px;">Julian Vance</h1>
+        <p style="font-size:16px;color:var(--text-secondary);">Systems Engineer · San Francisco · hello@julianvance.dev</p>
+      </div>
+      <button type="button" class="guestbook-submit-btn" onclick="window.print()">PRINT / PDF</button>
+    </div>
+
+    <section class="resume-section">
+      <p class="eyebrow eyebrow--muted" style="margin-bottom:12px;">EXPERIENCE</p>
+
+      <div class="resume-item">
+        <div class="resume-item__top">
+          <span class="resume-item__role">Nexus Labs — Systems Engineer</span>
+          <span class="career-card__dates">JUN 2024 — PRESENT</span>
+        </div>
+        <p style="font-size:15px;color:var(--text-secondary);line-height:1.6;">
+          Core contributor to the Atlas open-source sequencer. Built native execution pipelines (8x speedup), led Hyperion testnet scaling to 4,500+ TPS, and implemented snapshot sync orchestration.
+        </p>
+      </div>
+
+      <div class="resume-item">
+        <div class="resume-item__top">
+          <span class="resume-item__role">Solaris Protocol — Full Stack Engineer</span>
+          <span class="career-card__dates">JUL 2022 — JUL 2024</span>
+        </div>
+        <p style="font-size:15px;color:var(--text-secondary);line-height:1.6;">
+          Built smart contracts, high-frequency indexing services, and web interfaces supporting over $12M in active liquidity.
+        </p>
+      </div>
+
+      <div class="resume-item">
+        <div class="resume-item__top">
+          <span class="resume-item__role">Kinetix Bio — Product Lead</span>
+          <span class="career-card__dates">AUG 2023 — FEB 2024</span>
+        </div>
+        <p style="font-size:15px;color:var(--text-secondary);line-height:1.6;">
+          Led product engineering across molecular search workflows, cutting average query latency from 4.2s down to 180ms.
+        </p>
+      </div>
+
+      <div class="resume-item">
+        <div class="resume-item__top">
+          <span class="resume-item__role">Verge Social — Founding Engineer</span>
+          <span class="career-card__dates">FEB 2022 — JUN 2022</span>
+        </div>
+        <p style="font-size:15px;color:var(--text-secondary);line-height:1.6;">
+          Early technical hire building creator credential graphs, onboarding flows, and pre-seed accelerator prototypes.
+        </p>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <p class="eyebrow eyebrow--muted" style="margin-bottom:12px;">CORE STACK</p>
+      <p style="font-family:var(--font-headline);font-size:20px;line-height:1.6;color:var(--ink);">
+        Rust, TypeScript, Go, PostgreSQL, Distributed Consensus, Embedded Telemetry, Vanilla HTML/CSS/JS.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

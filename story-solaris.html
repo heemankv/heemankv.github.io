@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solaris Protocol — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link is-active">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="story-page">
+      <div class="story-back-wrap">
+        <a href="index.html#career" class="story-back">← BACK TO TIMELINE</a>
+      </div>
+
+      <header class="story-header">
+        <p class="eyebrow eyebrow--muted">FULL STACK ENGINEER · JUL 2022 → JUL 2024</p>
+        <h1 class="story-header__title">Solaris Protocol</h1>
+        <p class="story-header__lead">
+          Fixed-duration financial infrastructure that grew from early testnet experiments to over $12M in active liquidity.
+        </p>
+      </header>
+
+      <section class="story-gallery story-gallery--two">
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-2a.svg" alt="Solaris Protocol V2 dashboard" />
+        </div>
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-2b.svg" alt="Solaris Protocol engineering summit" />
+        </div>
+      </section>
+
+      <section class="story-prose">
+        <p>
+          Joining <strong>Solaris Protocol</strong> right after sophomore year meant learning production reliability under real-world stakes. I worked across the full stack — from low-level settlement contracts to sub-second portfolio indexing APIs and the web interface.
+        </p>
+
+        <ul class="story-points">
+          <li class="story-point">
+            <span class="story-point__num">01</span>
+            <span>
+              Rebuilt the <strong>Order-Book Indexer</strong> from scratch, reducing event lag during high-volatility blocks from 18 seconds to under 400 milliseconds.
+            </span>
+          </li>
+          <li class="story-point">
+            <span class="story-point__num">02</span>
+            <span>
+              Co-authored automated invariant &amp; fuzzing suites ahead of two external security audits, catching subtle rounding edge cases before mainnet launch.
+            </span>
+          </li>
+          <li class="story-point">
+            <span class="story-point__num">03</span>
+            <span>
+              Shipped multi-network deployment scripts and live liquidity health monitors supporting operations across three chains.
+            </span>
+          </li>
+        </ul>
+
+        <p>
+          Two years at Solaris gave me a lasting appreciation for defense-in-depth engineering and clean, legible interfaces over complex financial primitives.
+        </p>
+      </section>
+
+      <nav class="story-pagination" aria-label="Story navigation">
+        <a href="story-nexus.html" class="story-pagination__link">
+          <span class="story-pagination__dir">← PREVIOUS ROLE</span>
+          <span class="story-pagination__name">Nexus Labs</span>
+        </a>
+        <div class="story-pagination__divider" aria-hidden="true"></div>
+        <a href="story-kinetix.html" class="story-pagination__link story-pagination__link--next">
+          <span class="story-pagination__dir">NEXT ROLE →</span>
+          <span class="story-pagination__name">Kinetix Bio</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

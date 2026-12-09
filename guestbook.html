@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guestbook — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Material+Symbols+Outlined:wght@400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link">work</a>
+        <a href="guestbook.html" class="site-nav__link is-active">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="guestbook-page">
+    <p class="eyebrow eyebrow--muted">THE WALL</p>
+    <h1 class="page-title-lg">Sign my wall.</h1>
+    <p class="page-intro">
+      If we've met, worked, hacked, shipped, or just shared coffee together — leave your mark.
+    </p>
+
+    <!-- Signer Pills Strip -->
+    <div class="signer-pills" id="signer-pills">
+      <button type="button" class="signer-pill" data-target-entry="entry-1">
+        <img src="assets/images/avatar-1.svg" alt="Elena Rostova" class="signer-pill__avatar" />
+        <span class="signer-pill__name">Elena Rostova</span>
+      </button>
+      <button type="button" class="signer-pill" data-target-entry="entry-2">
+        <img src="assets/images/avatar-2.svg" alt="Marcus Chen" class="signer-pill__avatar" />
+        <span class="signer-pill__name">Marcus Chen</span>
+      </button>
+      <button type="button" class="signer-pill" data-target-entry="entry-3">
+        <img src="assets/images/avatar-3.svg" alt="Priya Nair" class="signer-pill__avatar" />
+        <span class="signer-pill__name">Priya Nair</span>
+      </button>
+    </div>
+
+    <!-- 2-Column Content & Stats Sidebar -->
+    <div class="guestbook-grid">
+      <section class="guestbook-entries" id="guestbook-entries" data-base-count="3">
+        <article class="guestbook-entry" id="entry-1">
+          <div class="guestbook-entry__head">
+            <span class="guestbook-entry__meta">2026.09.18 // 0X001C</span>
+            <span class="guestbook-entry__author">Elena Rostova</span>
+          </div>
+          <p class="guestbook-entry__body">
+            He helped our engineering team modernize our internal automation pipeline and cut deployment friction in half during our spring release.
+          </p>
+        </article>
+
+        <article class="guestbook-entry" id="entry-2">
+          <div class="guestbook-entry__head">
+            <span class="guestbook-entry__meta">2026.07.04 // 0X0015</span>
+            <span class="guestbook-entry__author">Marcus Chen</span>
+          </div>
+          <p class="guestbook-entry__body">
+            Watched him debug a gnarly consensus race condition at 2 AM before demo day with zero panic and total clarity. Always great building alongside him.
+          </p>
+        </article>
+
+        <article class="guestbook-entry" id="entry-3">
+          <div class="guestbook-entry__head">
+            <span class="guestbook-entry__meta">2026.05.22 // 0X000E</span>
+            <span class="guestbook-entry__author">Priya Nair</span>
+          </div>
+          <p class="guestbook-entry__body">
+            Reliable, thoughtful, and somehow always finds time to review pull requests and mentor junior builders on the side.
+          </p>
+        </article>
+      </section>
+
+      <aside class="guestbook-sidebar">
+        <p class="eyebrow eyebrow--muted">STATISTICS</p>
+
+        <div class="guestbook-stat">
+          <p class="eyebrow eyebrow--muted">TOTAL ENTRIES</p>
+          <p class="guestbook-stat__value" id="guestbook-total">3</p>
+        </div>
+
+        <div class="guestbook-stat">
+          <p class="eyebrow eyebrow--muted">MOST RECENT ORIGIN</p>
+          <p class="guestbook-stat__value" id="guestbook-origin">—</p>
+        </div>
+
+        <svg class="guestbook-stat__icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+          <polyline points="7 10 10 13 7 16"></polyline>
+          <line x1="12" y1="16" x2="17" y2="16"></line>
+        </svg>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Fixed Bottom Sign Bar -->
+  <div class="guestbook-bar">
+    <div class="guestbook-bar__inner">
+      <form id="guestbook-form" novalidate>
+        <div class="guestbook-form__top">
+          <label class="guestbook-field guestbook-field--name">
+            <span class="eyebrow eyebrow--muted">NAME</span>
+            <input
+              type="text"
+              id="gb-name"
+              class="guestbook-input"
+              placeholder="Your name"
+              maxlength="60"
+              required
+            />
+          </label>
+
+          <label class="guestbook-field guestbook-field--social">
+            <span class="eyebrow eyebrow--muted">SOCIAL LINK</span>
+            <input
+              type="url"
+              id="gb-social"
+              class="guestbook-input"
+              placeholder="https://..."
+              maxlength="120"
+            />
+          </label>
+
+          <div class="guestbook-field--submit">
+            <button type="submit" class="guestbook-submit-btn">
+              <span>SIGN</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <label class="guestbook-field">
+          <span class="eyebrow eyebrow--muted">YOUR BIT</span>
+          <textarea
+            id="gb-message"
+            class="guestbook-textarea"
+            rows="2"
+            placeholder="300 characters max"
+            maxlength="300"
+            required
+          ></textarea>
+        </label>
+
+        <p class="guestbook-feedback" id="guestbook-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

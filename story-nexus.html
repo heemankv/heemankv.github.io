@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Labs — Julian Vance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="index.html" class="site-nav__brand">Julian Vance</a>
+      <nav class="site-nav__links" aria-label="Primary navigation">
+        <a href="index.html#career" class="site-nav__link is-active">work</a>
+        <a href="guestbook.html" class="site-nav__link">guestbook</a>
+        <a href="contact.html" class="site-nav__link">contact</a>
+        <a href="resume.html" class="site-nav__link">resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="story-page">
+      <div class="story-back-wrap">
+        <a href="index.html#career" class="story-back">← BACK TO TIMELINE</a>
+      </div>
+
+      <header class="story-header">
+        <p class="eyebrow eyebrow--muted">SYSTEMS ENGINEER · JUN 2024 → PRESENT</p>
+        <h1 class="story-header__title">Nexus Labs</h1>
+        <p class="story-header__lead">
+          Core contributor to Atlas, the open-source rollup sequencer — with 120+ pull requests merged across execution and orchestration.
+        </p>
+      </header>
+
+      <section class="story-gallery story-gallery--two">
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-1a.svg" alt="Nexus Labs whiteboard architecture session" />
+        </div>
+        <div class="story-gallery__frame">
+          <img src="assets/images/story-1b.svg" alt="Nexus Labs engineering retreat" />
+        </div>
+      </section>
+
+      <section class="story-prose">
+        <p>
+          Nexus Labs builds foundational infrastructure for deterministic rollups. My focus has been <strong>Atlas</strong> — the high-throughput Rust sequencer powering production networks. Across <a href="#story-top" class="link-underlined">nexus-labs/atlas</a> and <a href="#story-top" class="link-underlined">nexus-labs/orchestrator</a>, I ship core features, review architectural proposals, and keep state transitions predictable at scale.
+        </p>
+
+        <ul class="story-points">
+          <li class="story-point">
+            <span class="story-point__num">01</span>
+            <span>
+              Building the <strong>Native Execution Pipeline</strong> — bypasses legacy interpreter overhead to execute deterministic workloads directly in Rust, delivering an <strong>8x throughput speedup</strong> verified by side-by-side state comparators. <a href="#story-top" class="link-underlined">Design notes →</a>
+            </span>
+          </li>
+          <li class="story-point">
+            <span class="story-point__num">02</span>
+            <span>
+              Led <a href="#story-top" class="link-underlined">Hyperion</a>, a stress-test application network that sustained over 4,500 transactions per second across peak burst windows without dropping state consistency.
+            </span>
+          </li>
+          <li class="story-point">
+            <span class="story-point__num">03</span>
+            <span>
+              Engineered a distributed snapshot-sync daemon (6x faster node bootstrap) alongside 30+ automated Grafana &amp; alert rules covering five staging and production clusters.
+            </span>
+          </li>
+        </ul>
+
+        <p>
+          Working inside a tight-knit systems team has taught me how much clarity matters: good invariants, honest benchmarks, and tooling that lets everyone ship without fear.
+        </p>
+      </section>
+
+      <nav class="story-pagination" aria-label="Story navigation">
+        <a href="story-solaris.html" class="story-pagination__link story-pagination__link--next">
+          <span class="story-pagination__dir">NEXT ROLE →</span>
+          <span class="story-pagination__name">Solaris Protocol</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__copy">© 2026 JULIANVANCE.DEV</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
